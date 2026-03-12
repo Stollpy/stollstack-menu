@@ -1,0 +1,37 @@
+{
+    "name": "stollstack/menu",
+    "description": "Extensible menu system for StollStack feature packages",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "authors": [{"name": "Stollpy", "email": "contact@stollpy.com"}],
+    "repositories": [
+        {"type": "path", "url": "../feature"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "stollstack/feature": "^1.0",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "StollStack\\Feature\\Menu\\": "src/"
+        }
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "StollStack\\Feature\\Menu\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["StollStack\\Feature\\Menu\\MenuServiceProvider"]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
